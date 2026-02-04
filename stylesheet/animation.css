@@ -1,0 +1,100 @@
+.wow04 p {
+  width: 1280px;
+  line-height: 20px;
+  font-size: 20px;
+  color: #f90047;
+  animation: runnin 4s infinite alternate;
+  position: absolute;
+}
+@keyframes runnin {
+  from {
+    left: 30px;
+  }
+  to {
+    left: -30px;
+  }
+}
+.wow09 p {
+  width: 1280px;
+  line-height: 20px;
+  font-size: 20px;
+  color: #a00750;
+  animation: runnin 4s infinite alternate;
+  position: absolute;
+}
+@keyframes runnin {
+  from {
+    left: 30px;
+  }
+  to {
+    left: -30px;
+  }
+}
+.puppet {
+  width: 50px;
+  height: 25px;
+  font-size: 13em;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  animation: pulse 4s infinite;
+}
+@keyframes circle-to-square90 {
+  0% {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  100% {
+    width: 200px;
+    height: 200px;
+
+    border-radius: 10%;
+  }
+}
+.boomball {
+  animation: floatUpDown 5s ease-in-out infinite;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.boomball img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@keyframes gum01 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.train {
+  animation: trainAnim 6s steps(1) infinite;
+  margin-top: 0vw;
+  margin-left: -300vw;
+  background-image: url("/image/train.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation-name: lamp;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  /*animation-direction: alternate-reverse;*/
+  animation-timing-function: cubic-bezier(1, 0, 0, 1);
+}
+@keyframes trainAnim {
+  10% {
+    margin-top: 0vw;
+    margin-left: -300vw;
+  }
+  100% {
+    margin-top: 50vw;
+    margin-left: 100vw;
+  }
+}
